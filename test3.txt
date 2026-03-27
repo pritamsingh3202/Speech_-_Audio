@@ -1,0 +1,4 @@
+word_in_dict=False
+dict_keys_sample=['शून्य', 'एक', 'दो', 'तीन', 'चार']
+word_repr='तन'
+first_key_repr='शून्य'

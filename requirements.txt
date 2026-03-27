@@ -1,0 +1,27 @@
+# Core ML
+torch
+torchaudio
+transformers>=4.33.0
+datasets
+accelerate
+
+# Audio
+librosa
+soundfile
+
+# Evaluation
+jiwer
+evaluate
+
+# Data processing
+requests
+tqdm
+numpy
+pandas
+regex
+
+# Hindi NLP
+indic-nlp-library
+
+# Utilities
+sentencepiece

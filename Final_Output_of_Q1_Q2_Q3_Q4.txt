@@ -1,0 +1,363 @@
+============================================================
+Model                                      WER      WER %
+------------------------------------------------------------
+Whisper-small (pretrained)              0.8201     82.01%
+Whisper-small (fine-tuned Hindi)        0.8299     82.99%
+Improvement                            -0.0099     -0.99%
+============================================================
+
+
+
+ERROR TAXONOMY
+============================================================
+
+📌 Homophone Confusion (15 occurrences)
+--------------------------------------------------
+  REF:  इसे केमिकल का ph कहा जाता है आप लाल गोभी के जूस का इस्तेमाल करके एक संकेतक बना स
+  PRED: इसे केमिकल का पीज कहा जाता है आप लाल गोभी के जूस को इस्तमाल करके एक संके तक बना
+  WHY:  Words sound similar but spelled differently
+
+  REF:  ये जोड़े अपने बच्चे के लिए गोद लेने की योजना बनाने का विकल्प चुन सकते हैं
+  PRED: ये जोड़े अपने बच्छे के लिए गोड लेने की योजना बनाने का विकल्क चुन सकते हैं
+  WHY:  Words sound similar but spelled differently
+
+  REF:  ग्रीनलैंड को बहुत कम जगह बसाया गया था नॉर्स सगास में वे कहते हैं कि एरिक रेड हत्
+  PRED: गरीलेंड को बहुत कम जग़़ बसाया गया ता नोर्ष शगास में भे कहते हैं कि एरेक रेड रेद
+  WHY:  Words sound similar but spelled differently
+
+  REF:  पुरुषों को दृढ़ता से नकारें और अपनी बात पर बेहिचक अड़ी रहें सांस्कृतिक अंतरों के
+  PRED: प्रुशों को दिर्दिटा से नकारें और अपनी बाद पर भेहिचक अडी रहें सांसक्रिरतिक अंटरों
+  WHY:  Words sound similar but spelled differently
+
+  REF:  एंटरटेनमेंट न्यूज़ वेबसाइट tmz का मानना है कि फ़ोटोग्राफर ने अपना वाहन सेपुलवेडा
+  PRED: अटर्टीमिन नुज वेप्साइट तीम्जी का मानना है कि फ़ोड़गरफर ने अपना वाहन सुपल वेडा भु
+  WHY:  Words sound similar but spelled differently
+
+
+📌 Insertion Error (11 occurrences)
+--------------------------------------------------
+  REF:  इसे केमिकल का ph कहा जाता है आप लाल गोभी के जूस का इस्तेमाल करके एक संकेतक बना स
+  PRED: इसे केमिकल का पीज कहा जाता है आप लाल गोभी के जूस को इस्तमाल करके एक संके तक बना
+  WHY:  Prediction has 1 extra words
+
+  REF:  ग्रीनलैंड को बहुत कम जगह बसाया गया था नॉर्स सगास में वे कहते हैं कि एरिक रेड हत्
+  PRED: गरीलेंड को बहुत कम जग़़ बसाया गया ता नोर्ष शगास में भे कहते हैं कि एरेक रेड रेद
+  WHY:  Prediction has 3 extra words
+
+  REF:  कीटविज्ञानियों द्वारा बग शब्द का उपयोग कीटों के इस समूह के लिए एक औपचारिक तौर पर
+  PRED: कीत रिग्यानियों दूरा बग शब्द का उप्योग कीतूं के इस समुग के लिए एक अप्चारिक तोर प
+  WHY:  Prediction has 1 extra words
+
+  REF:  अंत में कई ऐसी छोटी बिल्लियाँ लूज़ पेट कैट्स सहित हैं जो कीट रोडंट्स छिपकलियों औ
+  PRED: अन्त में तटी आँसी चोटी बिल्या लूस पेट कैट्स सहेट हैं जो की त रोड़न्स चिपकल्यों औ
+  WHY:  Prediction has 1 extra words
+
+  REF:  बच्चों को कई वजहों से फ़ॉस्टर केयर में रखा जाता है जिनमें अनदेखी करना बुरा बर्ता
+  PRED: बच्छों को कई बज्छों से पोस्टर केर में रख्खा जाता है जिन में अंदेकी करना बुरा भरत
+  WHY:  Prediction has 2 extra words
+
+
+📌 Number Error (8 occurrences)
+--------------------------------------------------
+  REF:  इसे केमिकल का ph कहा जाता है आप लाल गोभी के जूस का इस्तेमाल करके एक संकेतक बना स
+  PRED: इसे केमिकल का पीज कहा जाता है आप लाल गोभी के जूस को इस्तमाल करके एक संके तक बना
+  WHY:  Mismatch in number words or digits between ref and pred
+
+  REF:  कीटविज्ञानियों द्वारा बग शब्द का उपयोग कीटों के इस समूह के लिए एक औपचारिक तौर पर
+  PRED: कीत रिग्यानियों दूरा बग शब्द का उप्योग कीतूं के इस समुग के लिए एक अप्चारिक तोर प
+  WHY:  Mismatch in number words or digits between ref and pred
+
+  REF:  एंटरटेनमेंट न्यूज़ वेबसाइट tmz का मानना है कि फ़ोटोग्राफर ने अपना वाहन सेपुलवेडा
+  PRED: अटर्टीमिन नुज वेप्साइट तीम्जी का मानना है कि फ़ोड़गरफर ने अपना वाहन सुपल वेडा भु
+  WHY:  Mismatch in number words or digits between ref and pred
+
+  REF:  इसलिए यह माना जा रहा है कि नोटेशन को सिर्फ़ एक लेबल के रूप में जोड़ा गया था
+  PRED: इस्टिए ये माना जा रहा है की, नोटेशन को सिव एक लेबल की रूप में जोडा गया था.
+  WHY:  Mismatch in number words or digits between ref and pred
+
+  REF:  बच्चों के लिए बनी जगह में पिरामिड साउंड एंड लाइट शो सबसे दिलचस्प चीज़ों में से ए
+  PRED: बच्छो के लिए बनी जगा में पिरामिट साँँड अँद लाईच शो सब से दिल्च़ चीजो में से एक ह
+  WHY:  Mismatch in number words or digits between ref and pred
+
+
+📌 Deletion Error (8 occurrences)
+--------------------------------------------------
+  REF:  उनकी अनुशासित रक्षा गेंदबाजी की कला और टीम के अच्छे काम ने उन्हें बाहर खड़ा कर द
+  PRED: उनकी अनुशासित रक्षा गेंदबाजी की कला और तीम के अच्छे काम ने बाहर कडा कर दिया और अ
+  WHY:  Prediction is missing 1 words
+
+  REF:  एंटरटेनमेंट न्यूज़ वेबसाइट tmz का मानना है कि फ़ोटोग्राफर ने अपना वाहन सेपुलवेडा
+  PRED: अटर्टीमिन नुज वेप्साइट तीम्जी का मानना है कि फ़ोड़गरफर ने अपना वाहन सुपल वेडा भु
+  WHY:  Prediction is missing 1 words
+
+  REF:  ये सिद्धांत देखते हैं कि कुछ लोगों के बारे में ऐसी कौन-सी बातें हैं जो उन्हें वह
+  PRED: ये सिद्धान देकते हैं कि कुछ लोगो के बारे में अजी कुन्सी बाते हैं जो उने वही जीजे
+  WHY:  Prediction is missing 1 words
+
+  REF:  कुछ अणुओं में अस्थिर केंद्रक होता है जिसका मतलब यह है कि उनमें थोड़े या बिना किस
+  PRED: अग्वो में आज्द्टर केंद्रख होता है, जिसका मतला भी आजा की उन्मे थोडे या बिना किसी
+  WHY:  Prediction is missing 1 words
+
+  REF:  ज़्यादा टैक्स वाले देशों में रहने वाले पर्यटक कभी-कभी खास तौर पर मादक पेय और तम्
+  PRED: जआदा टेक्स वाले देशो मेरहने बाले परेटेक कवी कवी खाश तोर पर मादग पे और तमबाकु जैस
+  WHY:  Prediction is missing 1 words
+
+
+📌 Repetition Error (3 occurrences)
+--------------------------------------------------
+  REF:  ज़्यादा टैक्स वाले देशों में रहने वाले पर्यटक कभी-कभी खास तौर पर मादक पेय और तम्
+  PRED: जआदा टेक्स वाले देशो मेरहने बाले परेटेक कवी कवी खाश तोर पर मादग पे और तमबाकु जैस
+  WHY:  Model repeats words/phrases not present in reference
+
+  REF:  बच्चों को कई वजहों से फ़ॉस्टर केयर में रखा जाता है जिनमें अनदेखी करना बुरा बर्ता
+  PRED: बच्छों को कई बज्छों से पोस्टर केर में रख्खा जाता है जिन में अंदेकी करना बुरा भरत
+  WHY:  Model repeats words/phrases not present in reference
+
+  REF:  टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआं दिखाया गया है
+  PRED: तेलीविशन रिपोटो में प्लाँट से निकलने वाला सबे दूए दूए गया हैर।
+  WHY:  Model repeats words/phrases not present in reference
+
+
+📌 Partial/Truncated Word (1 occurrences)
+--------------------------------------------------
+  REF:  अंत में कई ऐसी छोटी बिल्लियाँ लूज़ पेट कैट्स सहित हैं जो कीट रोडंट्स छिपकलियों औ
+  PRED: अन्त में तटी आँसी चोटी बिल्या लूस पेट कैट्स सहेट हैं जो की त रोड़न्स चिपकल्यों औ
+  WHY:  Prediction contains incomplete or single-character fragments
+
+
+📌 English Word Error (1 occurrences)
+--------------------------------------------------
+  REF:  बच्चों के लिए बनी जगह में पिरामिड साउंड एंड लाइट शो सबसे दिलचस्प चीज़ों में से ए
+  PRED: बच्छो के लिए बनी जगा में पिरामिट साँँड अँद लाईच शो सब से दिल्च़ चीजो में से एक ह
+  WHY:  Mismatch in transliterated English words in Devanagari
+
+
+📌 Substitution Error (1 occurrences)
+--------------------------------------------------
+  REF:  वैज्ञानिक यह निष्कर्ष निकालने में सक्षम थे कि काला पदार्थ अन्य काले पदार्थ को उस
+  PRED: وہ جانکی اور نشکش نکالنے میں سکشم تھے کی کالا پدارتانی کالے پدارت کو اسی طرح پرو
+  WHY:  One or more words replaced with different words
+
+
+
+===============================================================
+  Q2: ASR Cleanup Pipeline
+
+NUMBER NORMALIZATION EXAMPLES
+  Simple: do -> 2
+  BEFORE: मेरे पास दो किताबें हैं
+  AFTER:  मेरे पास 2 किताबें हैं
+
+  Compound: teen sau chauvan -> 354
+  BEFORE: तीन सौ चौवन लोग आए
+  AFTER:  54 लोग आए
+
+  Compound: pachchees -> 25
+  BEFORE: पच्चीस दिन हो गए
+  AFTER:  25 दिन हो गए
+
+  Compound: ek hazaar -> 1000
+  BEFORE: एक हज़ार रुपये
+  AFTER:  1000 रुपये
+
+
+
+=======================================================================
+
+  INPUT:  मेरा इंटरव्यू बहुत अच्छा गया और मुझे जॉब मिल गई
+  OUTPUT: मेरा [EN]इंटरव्यू[/EN] बहुत अच्छा गया और मुझे [EN]जॉब[/EN] मिल गई
+  FOUND:  इंटरव्यू(interview), जॉब(job)
+
+  INPUT:  ये प्रॉब्लम सॉल्व नहीं हो रहा
+  OUTPUT: ये [EN]प्रॉब्लम[/EN] [EN]सॉल्व[/EN] नहीं हो रहा
+  FOUND:  प्रॉब्लम(problem), सॉल्व(solve)
+
+  INPUT:  स्कूल में टीचर ने प्रोजेक्ट दिया है
+  OUTPUT: [EN]स्कूल[/EN] में [EN]टीचर[/EN] ने [EN]प्रोजेक्ट[/EN] दिया है
+  FOUND:  स्कूल(school), टीचर(teacher), प्रोजेक्ट(project)
+
+  INPUT:  कंप्यूटर पर ऑनलाइन क्लास चल रही है
+  OUTPUT: [EN]कंप्यूटर[/EN] पर [EN]ऑनलाइन[/EN] [EN]क्लास[/EN] चल रही है
+  FOUND:  कंप्यूटर(computer), ऑनलाइन(online), क्लास(class)
+
+  INPUT:  हम कैम्प में टेंट लगाकर रहे थे
+  OUTPUT: हम [EN]कैम्प[/EN] में [EN]टेंट[/EN] लगाकर रहे थे
+  FOUND:  कैम्प(camp), टेंट(tent)
+
+  INPUT:  बस का टिकट लेना है मार्केट जाने के लिए
+  OUTPUT: [EN]बस[/EN] का [EN]टिकट[/EN] लेना है [EN]मार्केट[/EN] जाने के लिए
+  FOUND:  बस(bus), टिकट(ticket), मार्केट(market)
+
+
+
+
+============================================================
+FULL PIPELINE (Number Norm → English Tag)
+
+
+  INPUT:    मेरे पास तीन सौ चौवन रुपये हैं और मुझे इंटरव्यू के लिए जाना है
+  NUMBERS:  मेरे पास 54 रुपये हैं और मुझे इंटरव्यू के लिए जाना है
+  ENGLISH:  मेरे पास 54 रुपये हैं और मुझे [EN]इंटरव्यू[/EN] के लिए जाना है
+
+  INPUT:    दो-चार बातें करनी हैं प्रॉब्लम सॉल्व करने के लिए
+  NUMBERS:  दो-चार बातें करनी हैं प्रॉब्लम सॉल्व करने के लिए
+  ENGLISH:  दो-चार बातें करनी हैं [EN]प्रॉब्लम[/EN] [EN]सॉल्व[/EN] करने के लिए
+
+  INPUT:    पच्चीस दिन हो गए कॉलेज नहीं गया
+  NUMBERS:  25 दिन हो गए कॉलेज नहीं गया
+  ENGLISH:  25 दिन हो गए [EN]कॉलेज[/EN] नहीं गया
+
+  INPUT:    एक हज़ार रुपये दो और मोबाइल खरीदो
+  NUMBERS:  1000 रुपये 2 और मोबाइल खरीदो
+  ENGLISH:  1000 रुपये 2 और [EN]मोबाइल[/EN] खरीदो
+
+
+
+
+============================================================
+  Q3: Hindi Spelling Classifier
+
+[WARN] Words file not found: D:\assment1\dataset\unique_words.txt
+[INFO] No words file found. Running with demo words...
+[INFO] Classifying 20 words...
+
+
+
+==================================================
+SPELLING CLASSIFICATION RESULTS
+
+  Total words:     20
+  Correct:         17 (85.0%)
+  Incorrect:       3 (15.0%)
+
+  Confidence Distribution:
+    high: 6
+    medium: 13
+    low: 1
+==================================================
+  Saved to: D:\assment1\results\spelling_results.csv
+
+spelling_results.csv:-
+===============================
+1.word,classification,confidence,reason
+2.नमस्ते,correct,low,Valid structure but not in known dictionary
+3.अच्छा,correct,medium,Short word with valid Devanagari structure
+4.कंप्यूटर,correct,high,Known English word in Devanagari (per guidelines)
+5.ाबच,incorrect,high,Starts with a vowel sign (matra)
+6. xyz,incorrect,high,Contains Roman/ASCII characters in Hindi text
+7. प्रोजेक्ट,correct,high,Known English word in Devanagari (per guidelines)
+8. ककककककक,incorrect,medium,Triple repeated character (likely typo)
+9. हैललो,correct,medium,Short word with valid Devanagari structure
+10.मोबाइल,correct,high,Known English word in Devanagari (per guidelines)
+11.स्कूल,correct,high,Known English word in Devanagari (per guidelines)
+12.पानी,correct,medium,Short word with valid Devanagari structure
+13.खाना,correct,medium,Short word with valid Devanagari structure
+14.जाना,correct,medium,Short word with valid Devanagari structure
+15.करना,correct,medium,Short word with valid Devanagari structure
+16.देना,correct,medium,Short word with valid Devanagari structure
+17.लेना,correct,medium,Short word with valid Devanagari structure
+18.बोलना,correct,medium,Short word with valid Devanagari structure
+19.सुनना,correct,medium,Short word with valid Devanagari structure
+20.पढ़ना,correct,medium,Short word with valid Devanagari structure
+21.लिखना,correct,medium,Short word with valid Devanagari structure
+
+
+LOW CONFIDENCE REVIEW (1 words)
+============================================================
+  नमस्ते               → correct    [low] Valid structure but not in known dictionary
+
+
+
+
+
+  Q4: Lattice-Based WER Evaluation
+============================================================
+Reference: उसने चौदह किताबें खरीदीं
+
+Model Outputs:
+  Model_A: उसने चौदह किताबें खरीदीं
+  Model_B: उसने 14 किताबें खरीदी
+  Model_C: उसने चौदह पुस्तकें खरीदीं
+  Model_D: उसने चौदह किताबे खरीदीं
+  Model_E: उसने चौदह किताबें खरीदी
+
+Final Lattice:
+  [0] ref='उसने' → alternatives: ['उसने']
+  [1] ref='चौदह' → alternatives: ['चौदह', '14']
+  [2] ref='किताबें' → alternatives: ['पुस्तकें', 'किताबे', 'किताबें']
+  [3] ref='खरीदीं' → alternatives: ['खरीदी', 'खरीदीं']
+
+
+
+
+
+
+===========================================================================
+Model                   Standard WER     Lattice WER     Improvement
+---------------------------------------------------------------------------
+  Model_A                    0.0000         0.0000 →       0.0000
+---------------------------------------------------------------------------
+---------------------------------------------------------------------------
+  Model_A                    0.0000         0.0000 →       0.0000
+  Model_B                    0.5000         0.0000 ↓       0.5000
+  Model_C                    0.2500         0.0000 ↓       0.2500
+  Model_D                    0.2500         0.0000 ↓       0.2500
+  Model_E                    0.2500         0.0000 ↓       0.2500
+===========================================================================
+
+  WER Reduced (unfairly penalized): ['Model_B', 'Model_C', 'Model_D', 'Model_E']
+  WER Unchanged:                    ['Model_A']
+---------------------------------------------------------------------------
+  Model_A                    0.0000         0.0000 →       0.0000
+  Model_B                    0.5000         0.0000 ↓       0.5000
+  Model_C                    0.2500         0.0000 ↓       0.2500
+  Model_D                    0.2500         0.0000 ↓       0.2500
+  Model_E                    0.2500         0.0000 ↓       0.2500
+===========================================================================
+
+---------------------------------------------------------------------------
+  Model_A                    0.0000         0.0000 →       0.0000
+  Model_B                    0.5000         0.0000 ↓       0.5000
+  Model_C                    0.2500         0.0000 ↓       0.2500
+  Model_D                    0.2500         0.0000 ↓       0.2500
+  Model_E                    0.2500         0.0000 ↓       0.2500
+---------------------------------------------------------------------------
+  Model_A                    0.0000         0.0000 →       0.0000
+  Model_B                    0.5000         0.0000 ↓       0.5000
+  Model_C                    0.2500         0.0000 ↓       0.2500
+  Model_D                    0.2500         0.0000 ↓       0.2500
+---------------------------------------------------------------------------
+  Model_A                    0.0000         0.0000 →       0.0000
+  Model_B                    0.5000         0.0000 ↓       0.5000
+---------------------------------------------------------------------------
+  Model_A                    0.0000         0.0000 →       0.0000
+  Model_B                    0.5000         0.0000 ↓       0.5000
+---------------------------------------------------------------------------
+  Model_A                    0.0000         0.0000 →       0.0000
+---------------------------------------------------------------------------
+  Model_A                    0.0000         0.0000 →       0.0000
+  Model_B                    0.5000         0.0000 ↓       0.5000
+  Model_C                    0.2500         0.0000 ↓       0.2500
+  Model_D                    0.2500         0.0000 ↓       0.2500
+  Model_E                    0.2500         0.0000 ↓       0.2500
+  Model_A                    0.0000         0.0000 →       0.0000
+  Model_B                    0.5000         0.0000 ↓       0.5000
+  Model_C                    0.2500         0.0000 ↓       0.2500
+  Model_D                    0.2500         0.0000 ↓       0.2500
+  Model_E                    0.2500         0.0000 ↓       0.2500
+  Model_B                    0.5000         0.0000 ↓       0.5000
+  Model_C                    0.2500         0.0000 ↓       0.2500
+  Model_D                    0.2500         0.0000 ↓       0.2500
+  Model_E                    0.2500         0.0000 ↓       0.2500
+===========================================================================
+
+  Model_D                    0.2500         0.0000 ↓       0.2500
+  Model_E                    0.2500         0.0000 ↓       0.2500
+===========================================================================
+
+===========================================================================
+
+  WER Reduced (unfairly penalized): ['Model_B', 'Model_C', 'Model_D', 'Model_E']
+  WER Reduced (unfairly penalized): ['Model_B', 'Model_C', 'Model_D', 'Model_E']
+  WER Unchanged:                    ['Model_A']
+  WER Increased:                    None

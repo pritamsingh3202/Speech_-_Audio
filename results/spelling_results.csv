@@ -1,0 +1,21 @@
+﻿word,classification,confidence,reason
+नमस्ते,correct,low,Valid structure but not in known dictionary
+अच्छा,correct,medium,Short word with valid Devanagari structure
+कंप्यूटर,correct,high,Known English word in Devanagari (per guidelines)
+ाबच,incorrect,high,Starts with a vowel sign (matra)
+xyz,incorrect,high,Contains Roman/ASCII characters in Hindi text
+प्रोजेक्ट,correct,high,Known English word in Devanagari (per guidelines)
+ककककककक,incorrect,medium,Triple repeated character (likely typo)
+हैललो,correct,medium,Short word with valid Devanagari structure
+मोबाइल,correct,high,Known English word in Devanagari (per guidelines)
+स्कूल,correct,high,Known English word in Devanagari (per guidelines)
+पानी,correct,medium,Short word with valid Devanagari structure
+खाना,correct,medium,Short word with valid Devanagari structure
+जाना,correct,medium,Short word with valid Devanagari structure
+करना,correct,medium,Short word with valid Devanagari structure
+देना,correct,medium,Short word with valid Devanagari structure
+लेना,correct,medium,Short word with valid Devanagari structure
+बोलना,correct,medium,Short word with valid Devanagari structure
+सुनना,correct,medium,Short word with valid Devanagari structure
+पढ़ना,correct,medium,Short word with valid Devanagari structure
+लिखना,correct,medium,Short word with valid Devanagari structure
